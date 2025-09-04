@@ -1,0 +1,46 @@
+# Build-Output
+bin/
+obj/
+
+# Visual Studio Dateien
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider/JetBrains
+.idea/
+
+# Mac / Linux
+.DS_Store
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# NuGet
+*.nupkg
+*.snupkg
+*.nuspec
+*.nuget.props
+*.nuget.targets
+project.lock.json
+project.fragment.lock.json
+
+# Backup & Cache
+*.bak
+*.cache
+*.tmp
+*.pidb
+
+# Test Ergebnisse
+TestResult*/
+[Ll]og/
+[Bb]uild[Ll]og.*
+
+# Sonstiges
+_ReSharper*/
+*.DotSettings.user
+{\rtf1}
